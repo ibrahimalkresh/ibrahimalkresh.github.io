@@ -44,3 +44,5 @@ body { background: var(--ds-page); }
 @media (min-width: 768px) { .academic-fields { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 .academic-institution { unicode-bidi: isolate; overflow-wrap: anywhere; }
 .academic-links a { display: inline-block; padding-block: 10px; }
+.academic-book-cover { display:block; width:clamp(120px,22vw,180px); height:auto; border-radius:8px; border:1px solid var(--ds-hairline); margin-block-end:12px; }
+@media (min-width: 768px) { .academic-book-cover { float:inline-start; margin-inline-end:20px; margin-block-end:6px; } }
