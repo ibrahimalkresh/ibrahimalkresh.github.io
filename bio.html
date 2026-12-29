@@ -10,6 +10,7 @@
 <link rel="alternate" hreflang="ar" href="https://ibrahimalkresh.github.io/bio.html">
 <link rel="alternate" hreflang="en" href="https://ibrahimalkresh.github.io/bio-en.html">
 <link rel="alternate" hreflang="x-default" href="https://ibrahimalkresh.github.io/">
+<link rel="alternate" type="application/rss+xml" title="ابراهيم الكريش — المستجدات" href="https://ibrahimalkresh.github.io/feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ibrahim Alkresh">
 <meta property="og:title" content="السيرة | ابراهيم الكريش">
@@ -21,35 +22,17 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/fonts.css">
 <link rel="stylesheet" href="/style.css">
-<script>
-document.documentElement.classList.add("js");
-document.addEventListener("DOMContentLoaded",function(){
-  var els=Array.prototype.slice.call(document.querySelectorAll(".reveal"));
-  function showAll(){els.forEach(function(e){e.classList.add("in")});}
-  if(!("IntersectionObserver" in window)||window.matchMedia("(prefers-reduced-motion: reduce)").matches){
-    showAll();return;}
-  var io=new IntersectionObserver(function(entries){entries.forEach(function(en){
-    if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}})},
-    {rootMargin:"120px 0px 120px 0px"});
-  els.forEach(function(e){io.observe(e)});
-  // failsafe: anything already in or above the viewport, and a last-resort timer
-  setTimeout(function(){
-    els.forEach(function(e){
-      var r=e.getBoundingClientRect();
-      if(r.top < window.innerHeight && r.bottom > -200){e.classList.add("in");io.unobserve(e);}
-    });
-  },300);
-  setTimeout(showAll,4000);
-});
-</script>
-
 </head>
 <body>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <header class="site-header"><div class="wrap">
-<a class="brand" href="/">ابراهيم الكريش</a>
 <nav class="nav" aria-label="التنقل الرئيسي"><a href="/books.html">الكتب</a><a href="/research.html">الأبحاث</a><a href="/bio.html" aria-current="page">السيرة</a><a href="/#contact">تواصل</a></nav>
+<div class="tools">
+<button class="ic" data-search aria-label="بحث" title="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></button>
 <a class="lang" href="/en.html" hreflang="en" lang="en">English</a>
+<button class="ic" data-theme-toggle aria-label="الوضع النهاري"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg></button>
+</div>
+<a class="brand" href="/"><span class="brand-ar">ابراهيم الكريش</span><span class="brand-en">Ibrahim Alkresh</span></a>
 </div></header>
 <main id="main">
 <div class="wrap">
@@ -80,7 +63,106 @@ document.addEventListener("DOMContentLoaded",function(){
 </main>
 <footer class="site-footer"><div class="wrap">
 <p style="margin:0">© ٢٠٢٦ ابراهيم الكريش · جميع الحقوق محفوظة</p>
-<nav aria-label="تذييل"><a href="/books.html">الكتب</a><a href="/research.html">الأبحاث</a><a href="/bio.html">السيرة</a><a href="/#contact">تواصل</a></nav>
+<nav aria-label="تذييل"><a href="/books.html">الكتب</a><a href="/research.html">الأبحاث</a><a href="/bio.html">السيرة</a><a href="/#contact">تواصل</a><a href="/feed.xml">خلاصة RSS</a></nav>
 <p style="margin:0"><a href="mailto:ibrahimgres@gmail.com">ibrahimgres@gmail.com</a></p>
 </div></footer>
+<script>
+(function(){
+  document.documentElement.classList.add("js");
+  /* theme */
+  try{
+    var t=localStorage.getItem("theme");
+    if(t) document.documentElement.setAttribute("data-theme",t);
+  }catch(e){}
+  function paint(){
+    var d=document.documentElement.getAttribute("data-theme")==="light";
+    document.querySelectorAll("[data-theme-toggle]").forEach(function(b){
+      b.setAttribute("aria-label", d?"الوضع الليلي":"الوضع النهاري");
+      b.innerHTML = d
+        ? '<svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>'
+        : '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M19.1 4.9l-1.7 1.7M6.6 17.4l-1.7 1.7"/></svg>';
+    });
+  }
+  document.addEventListener("click",function(e){
+    var b=e.target.closest("[data-theme-toggle]");
+    if(!b) return;
+    var d=document.documentElement.getAttribute("data-theme")==="light";
+    var next=d?"dark":"light";
+    document.documentElement.setAttribute("data-theme",next);
+    try{localStorage.setItem("theme",next)}catch(e){}
+    paint();
+  });
+  paint();
+  /* reveal */
+  document.addEventListener("DOMContentLoaded",function(){
+    var els=[].slice.call(document.querySelectorAll(".reveal"));
+    function showAll(){els.forEach(function(e){e.classList.add("in")});}
+    if(!("IntersectionObserver" in window)||window.matchMedia("(prefers-reduced-motion: reduce)").matches){showAll();return;}
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){
+      if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target);}})},{rootMargin:"120px 0px 120px 0px"});
+    els.forEach(function(e){io.observe(e)});
+    setTimeout(showAll,3000);
+  });
+  /* update filters */
+  document.addEventListener("click",function(e){
+    var c=e.target.closest("[data-filter]");
+    if(!c) return;
+    var f=c.getAttribute("data-filter");
+    document.querySelectorAll("[data-filter]").forEach(function(x){
+      x.setAttribute("aria-pressed", x===c?"true":"false");
+    });
+    document.querySelectorAll(".card-up[data-cat]").forEach(function(k){
+      k.hidden = !(f==="all" || k.getAttribute("data-cat")===f);
+    });
+  });
+  /* search */
+  var idx=null, open=false;
+  function loadIndex(){
+    if(idx) return Promise.resolve(idx);
+    return fetch("/search.json",{credentials:"same-origin"}).then(function(r){return r.json()}).then(function(d){idx=d;return d});
+  }
+  function overlay(){
+    var el=document.getElementById("so");
+    if(!el){
+      el=document.createElement("div");
+      el.id="so"; el.className="so"; el.setAttribute("data-open","0");
+      el.innerHTML='<div class="so-box" role="dialog" aria-modal="true" aria-label="بحث"><div class="so-field">'
+        +'<svg viewBox="0 0 24 24" style="width:1.1rem;height:1.1rem;stroke:currentColor;fill:none;stroke-width:1.7"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>'
+        +'<input type="search" placeholder="ابحث في الكتب والأبحاث والصفحات…" aria-label="بحث"><kbd>ESC</kbd></div>'
+        +'<div class="so-results"></div></div>';
+      document.body.appendChild(el);
+      el.addEventListener("click",function(e){ if(e.target===el) close(); });
+      el.querySelector("input").addEventListener("input",function(){ render(this.value); });
+    }
+    return el;
+  }
+  function render(q){
+    var box=document.querySelector("#so .so-results");
+    q=(q||"").trim().toLowerCase();
+    if(!idx){ box.innerHTML='<p class="so-empty">…</p>'; return; }
+    var hits=idx.filter(function(it){
+      var hay=(it.t+" "+it.s+" "+it.k).toLowerCase();
+      return !q || q.split(/\s+/).every(function(w){return hay.indexOf(w)>-1});
+    }).slice(0,12);
+    if(!hits.length){ box.innerHTML='<p class="so-empty">لا نتائج.</p>'; return; }
+    box.innerHTML=hits.map(function(it){
+      return '<a href="'+it.u+'"><b>'+it.t+'</b><span>'+it.k+(it.s?' · '+it.s:'')+'</span></a>';
+    }).join("");
+  }
+  function open_(){
+    var el=overlay(); el.setAttribute("data-open","1"); open=true;
+    loadIndex().then(function(){ render(el.querySelector("input").value); });
+    setTimeout(function(){ el.querySelector("input").focus(); },30);
+  }
+  function close(){ var el=document.getElementById("so"); if(el){el.setAttribute("data-open","0");} open=false; }
+  document.addEventListener("click",function(e){
+    if(e.target.closest("[data-search]")){ e.preventDefault(); open_(); }
+  });
+  document.addEventListener("keydown",function(e){
+    if((e.ctrlKey||e.metaKey)&&(e.key==="k"||e.key==="K")){ e.preventDefault(); open_(); }
+    if(e.key==="Escape"&&open){ close(); }
+  });
+})();
+</script>
+
 </body></html>
