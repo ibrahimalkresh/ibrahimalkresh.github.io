@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الصفحة غير موجودة | إبراهيم الكريش</title>
+<meta name="description" content="الصفحة التي تبحث عنها غير موجودة.">
+<meta name="author" content="إبراهيم الكريش · Ibrahim Alkresh">
+<link rel="canonical" href="https://ibrahimalkresh.github.io/404.html">
+<link rel="alternate" hreflang="ar" href="https://ibrahimalkresh.github.io/">
+<link rel="alternate" hreflang="en" href="https://ibrahimalkresh.github.io/en.html">
+<link rel="alternate" hreflang="x-default" href="https://ibrahimalkresh.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ibrahim Alkresh">
+<meta property="og:title" content="الصفحة غير موجودة | إبراهيم الكريش">
+<meta property="og:description" content="الصفحة التي تبحث عنها غير موجودة.">
+<meta property="og:url" content="https://ibrahimalkresh.github.io/404.html">
+<meta property="og:image" content="https://ibrahimalkresh.github.io/portrait.svg">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/style.css">
+<script>
+document.documentElement.classList.add("js");
+document.addEventListener("DOMContentLoaded",function(){
+  var els=Array.prototype.slice.call(document.querySelectorAll(".reveal"));
+  function showAll(){els.forEach(function(e){e.classList.add("in")});}
+  if(!("IntersectionObserver" in window)||window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+    showAll();return;}
+  var io=new IntersectionObserver(function(entries){entries.forEach(function(en){
+    if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}})},
+    {rootMargin:"120px 0px 120px 0px"});
+  els.forEach(function(e){io.observe(e)});
+  // failsafe: anything already in or above the viewport, and a last-resort timer
+  setTimeout(function(){
+    els.forEach(function(e){
+      var r=e.getBoundingClientRect();
+      if(r.top < window.innerHeight && r.bottom > -200){e.classList.add("in");io.unobserve(e);}
+    });
+  },300);
+  setTimeout(showAll,4000);
+});
+</script>
+
+</head>
+<body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="/">إبراهيم الكريش</a>
+<nav class="nav" aria-label="التنقل الرئيسي"><a href="/books.html">الكتب</a><a href="/research.html">الأبحاث</a><a href="/bio.html">السيرة</a><a href="/#contact">تواصل</a></nav>
+<a class="lang" href="/en.html" hreflang="en" lang="en">English</a>
+</div></header>
+<main id="main">
+<div class="wrap"><section class="hero"><div>
+<p class="hero-index">404</p>
+<h1>الصفحة غير موجودة</h1>
+<p class="hero-line">الرابط الذي فُتح لم يعد موجوداً. يمكن العودة إلى الصفحة الرئيسية أو تصفّح الكتب.</p>
+<div class="hero-cta"><a class="btn" href="/">الرئيسية</a>
+<a class="btn btn--ghost" href="/books.html">الكتب</a></div>
+</div></section></div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<p style="margin:0">© ٢٠٢٦ إبراهيم الكريش · جميع الحقوق محفوظة</p>
+<nav aria-label="تذييل"><a href="/books.html">الكتب</a><a href="/research.html">الأبحاث</a><a href="/bio.html">السيرة</a><a href="/#contact">تواصل</a></nav>
+<p style="margin:0"><a href="mailto:ibrahimgres@gmail.com">ibrahimgres@gmail.com</a></p>
+</div></footer>
+</body></html>
