@@ -637,3 +637,10 @@ html,body{overflow-x:clip}
 :lang(de) .hero--home .lede,:lang(en) .hero--home .lede,:lang(tr) .hero--home .lede{
   text-align:start;text-align-last:start}
 :lang(de) .card-up a,:lang(en) .card-up a,:lang(tr) .card-up a{display:inline-block}
+
+html:not([lang="ar"]) .hero--home .hero-latin{font-family:var(--display);letter-spacing:0;
+  text-transform:none;font-size:clamp(1rem,2.2vw,1.35rem);color:var(--ink-2);gap:1rem}
+html:not([lang="ar"]) .hero--home .hero-latin:before{flex:0 1 12rem}
+.sec-head .sec-badge{align-self:center}
+.sec-head h2{align-self:end}
+.sec-head .sec-latin{align-self:start}
