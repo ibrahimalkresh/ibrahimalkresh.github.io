@@ -633,3 +633,7 @@ html,body{overflow-x:clip}
 .hero--page .lede{max-width:44rem;margin-inline:auto}
 .sec-num{display:inline-block;background:linear-gradient(160deg,var(--orange),#b4642a);color:#1b1207;
   border-radius:.6rem;padding:.2rem .7rem;font-size:.8rem;font-weight:700;margin:0 0 .8rem}
+
+:lang(de) .hero--home .lede,:lang(en) .hero--home .lede,:lang(tr) .hero--home .lede{
+  text-align:start;text-align-last:start}
+:lang(de) .card-up a,:lang(en) .card-up a,:lang(tr) .card-up a{display:inline-block}
