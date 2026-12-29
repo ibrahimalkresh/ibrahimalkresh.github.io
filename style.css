@@ -1,3 +1,4 @@
+
 :root{
   --bg:#081820; --bg-2:#0b1f29; --panel:#0e2531; --panel-2:#12303d;
   --line:rgba(233,240,242,.10); --line-2:rgba(233,240,242,.18);
@@ -555,3 +556,28 @@ html.js .reveal.in{opacity:1;transform:none}
   width:.62rem;height:.62rem;border-radius:999px;background:var(--orange-2);
   box-shadow:0 0 0 6px rgba(224,122,58,.14);z-index:2}
 @media (max-width:620px){.hero--home .place{text-align:center;padding-inline-end:0}}
+
+.sec-head > div{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;
+  column-gap:1.1rem;align-items:center}
+.sec-head .sec-badge{grid-column:1;grid-row:1 / span 2;margin:0}
+.sec-head h2{grid-column:2;grid-row:1;margin:0}
+.sec-head .sec-latin{grid-column:2;grid-row:2;margin:.4rem 0 0}
+.facts li{padding:1.9rem 1.7rem}
+.stats li{padding:1.9rem 1.7rem}
+.sec--facts:after{content:"";display:block;height:clamp(56px,8vw,104px);margin-top:clamp(2rem,4vw,3rem);
+  background:linear-gradient(90deg, rgba(31,107,120,0) 0%, rgba(47,143,157,.55) 32%,
+    rgba(87,179,189,.30) 62%, rgba(31,107,120,0) 100%)}
+.hero-portrait .portrait:before{display:none}
+
+.hero--home:before{inset:-14% -10% -52%;
+  -webkit-mask-image:linear-gradient(to bottom,#000 42%,transparent 94%);
+  mask-image:linear-gradient(to bottom,#000 42%,transparent 94%);
+  background:
+    radial-gradient(52% 40% at 76% 10%, rgba(87,179,189,.13), transparent 72%),
+    radial-gradient(46% 34% at 16% 62%, rgba(224,122,58,.09), transparent 72%)}
+@media (max-width:620px){
+  .hero--home:before{inset:-8% -14% -40%;
+    background:
+      radial-gradient(70% 34% at 60% 8%, rgba(87,179,189,.12), transparent 74%),
+      radial-gradient(60% 30% at 30% 58%, rgba(224,122,58,.08), transparent 74%)}
+}
