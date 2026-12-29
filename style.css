@@ -644,3 +644,6 @@ html:not([lang="ar"]) .hero--home .hero-latin:before{flex:0 1 12rem}
 .sec-head .sec-badge{align-self:center}
 .sec-head h2{align-self:end}
 .sec-head .sec-latin{align-self:start}
+
+.bookcard .bc-cover{max-height:none;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(0,0,0,.12))}
+.bookcard .bc-cover img{height:auto;object-fit:contain;object-position:center}
