@@ -9,7 +9,7 @@
   "t": "Bücher",
   "u": "/books-de.html",
   "k": "Bücher",
-  "s": "Drei Bücher erschienen 2026 in erster Auflage: «سقوط الإنسان الأخير» (Der Fall des letzten"
+  "s": "Vier Bücher erschienen 2026 in erster Auflage: «سقوط الإنسان الأخير» (Der Fall des letzten"
  },
  {
   "t": "Forschung",
@@ -52,5 +52,11 @@
   "u": "/al-suyula-al-ruhiyya-de.html",
   "k": "Sachbuch",
   "s": "Die Unruhe der Gewissheit in einer sich wandelnden Welt"
+ },
+ {
+  "t": "سيكولوجية الشك المعاصر: بين البحث عن الحقيقة والهروب من القلق",
+  "u": "/sikulujiyyat-alshak-almuasir-de.html",
+  "k": "Sachbuch",
+  "s": "Zwischen der Suche nach Wahrheit und der Flucht vor der Angst"
  }
 ]
