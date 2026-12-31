@@ -9,7 +9,7 @@
   "t": "Books",
   "u": "/books-en.html",
   "k": "Books",
-  "s": "Three books published in their first edition in 2026: “The Fall of the Last Human: A Lette"
+  "s": "Four books published in their first edition in 2026: “The Fall of the Last Human: A Letter"
  },
  {
   "t": "Research",
@@ -52,5 +52,11 @@
   "u": "/al-suyula-al-ruhiyya-en.html",
   "k": "Research book",
   "s": "The Anxiety of Certainty in a Changing World"
+ },
+ {
+  "t": "سيكولوجية الشك المعاصر: بين البحث عن الحقيقة والهروب من القلق",
+  "u": "/sikulujiyyat-alshak-almuasir-en.html",
+  "k": "Research book",
+  "s": "Between the Search for Truth and Escape from Anxiety"
  }
 ]
