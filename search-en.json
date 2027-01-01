@@ -9,7 +9,7 @@
   "t": "Books",
   "u": "/books-en.html",
   "k": "Books",
-  "s": "Four books published in their first edition in 2026: “The Fall of the Last Human: A Letter"
+  "s": "Five books published in their first edition in 2026: “The Fall of the Last Human: A Letter"
  },
  {
   "t": "Research",
@@ -58,5 +58,11 @@
   "u": "/sikulujiyyat-alshak-almuasir-en.html",
   "k": "Research book",
   "s": "Between the Search for Truth and Escape from Anxiety"
+ },
+ {
+  "t": "علم النفس الديني: تاريخه ومدارسه ومناهجه وقضاياه",
+  "u": "/ilm-alnafs-aldini-en.html",
+  "k": "Research book",
+  "s": "A scientific map of the psychology of religion: its history, schools, methods and issues."
  }
 ]
