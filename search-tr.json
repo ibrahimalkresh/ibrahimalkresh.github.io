@@ -9,7 +9,7 @@
   "t": "Kitaplar",
   "u": "/books-tr.html",
   "k": "Kitaplar",
-  "s": "2026'da ilk baskılarıyla dört kitap yayımlandı: «سقوط الإنسان الأخير» (Son İnsanın Düşüşü)"
+  "s": "2026'da ilk baskılarıyla beş kitap yayımlandı: «سقوط الإنسان الأخير» (Son İnsanın Düşüşü),"
  },
  {
   "t": "Araştırma",
@@ -58,5 +58,11 @@
   "u": "/sikulujiyyat-alshak-almuasir-tr.html",
   "k": "İnceleme kitabı",
   "s": "Hakikat Arayışı ile Kaygıdan Kaçış Arasında"
+ },
+ {
+  "t": "علم النفس الديني: تاريخه ومدارسه ومناهجه وقضاياه",
+  "u": "/ilm-alnafs-aldini-tr.html",
+  "k": "İnceleme kitabı",
+  "s": "Din psikolojisinin bilimsel haritası: tarihi, ekolleri, yöntemleri ve soruları."
  }
 ]
